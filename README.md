@@ -70,6 +70,14 @@ All audit reports are publicly available and can be found in this directory.
 - **Scope**: Ostium vault controllers integration and Morpho Bundler3 adapter compatibility (`OstiumVaultController.sol`, `SwapAdapter.sol`, `VaultToVaultAction.sol`, `BalanceReplacementAdapter.sol`)
 - **Result**: 2 Medium, 17 Low/Info issues identified and resolved (rebalance validation logic, pending order management, swap adapter improvements)
 
+### 9. Cross-Chain Infrastructure Security Review
+
+- **Auditor**: Sherlock (oot2k, thekmj)
+- **Date**: March 3-5, 2026
+- **File**: `blend-26-03-10-0.sherlock.pdf`
+- **Scope**: Cross-chain infrastructure updates covering `AcrossXChainAdapter.sol`, `CCTPXChainAdapter.sol`, `XChainVaultAction.sol`, `BlendSafeFactory.sol`, `MorphoVaultLib.sol`, and `PriceLib.sol`
+- **Result**: 5 Low/Info issues identified, with 3 resolved and 2 acknowledged (CCTP finality threshold, executor-controlled slippage assumptions, pragma consistency, adapter dust invariant, and `PriceLib.normalize()` cleanup)
+
 ## File Naming Convention
 
 Audit reports follow the naming pattern: `blend-YY-MM-DD-N-auditor.pdf`
@@ -84,7 +92,8 @@ Across all audits, Blend has demonstrated:
 
 - ✅ Zero critical vulnerabilities
 - ✅ Zero high-risk vulnerabilities
-- ✅ Rapid remediation of all identified issues
+- ✅ Zero medium-risk vulnerabilities in published reports
+- ✅ Prompt remediation or acknowledgement of identified Low/Info findings
 - ✅ Mature and well-maintained codebase
 - ✅ Strong security posture across all protocol components
 
