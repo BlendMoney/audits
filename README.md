@@ -78,6 +78,14 @@ All audit reports are publicly available and can be found in this directory.
 - **Scope**: Cross-chain infrastructure updates covering `AcrossXChainAdapter.sol`, `CCTPXChainAdapter.sol`, `XChainVaultAction.sol`, `BlendSafeFactory.sol`, `MorphoVaultLib.sol`, and `PriceLib.sol`
 - **Result**: 5 Low/Info issues identified, with 3 resolved and 2 acknowledged (CCTP finality threshold, executor-controlled slippage assumptions, pragma consistency, adapter dust invariant, and `PriceLib.normalize()` cleanup)
 
+### 10. User Withdraw Controller Security Review
+
+- **Auditor**: Sherlock (oot2k, thekmj)
+- **Date**: April 29 - May 1, 2026
+- **File**: `blend-26-05-04-0.sherlock.pdf`
+- **Scope**: User withdraw controller, delegate controller, and supporting libraries (`UserWithdrawController.sol`, `DelegateController.sol`, `MorphoVaultLib.sol`, `PriceLib.sol`, `StrategyManager.sol`, `RebalanceTypes.sol`, `StrategyTypes.sol`)
+- **Result**: No critical, high, medium, or low severity issues
+
 ## File Naming Convention
 
 Audit reports follow the naming pattern: `blend-YY-MM-DD-N-auditor.pdf`
