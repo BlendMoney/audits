@@ -86,6 +86,14 @@ All audit reports are publicly available and can be found in this directory.
 - **Scope**: User withdraw controller, delegate controller, and supporting libraries (`UserWithdrawController.sol`, `DelegateController.sol`, `MorphoVaultLib.sol`, `PriceLib.sol`, `StrategyManager.sol`, `RebalanceTypes.sol`, `StrategyTypes.sol`)
 - **Result**: No critical, high, medium, or low severity issues
 
+### 11. Cross-Chain Adapter and Withdraw Controller Security Review
+
+- **Auditor**: Sherlock (deth, montecristo)
+- **Date**: June 10-12, 2026
+- **File**: `blend-26-06-12-0.sherlock.pdf`
+- **Scope**: Cross-chain adapters and user withdraw infrastructure (`AcrossXChainAdapter.sol`, `CCTPXChainAdapter.sol`, `OFTXChainAdapter.sol`, `UserWithdrawVaultAction.sol`, `XChainVaultAction.sol`, `IXChainAdapterController.sol`, `DeallocateLib.sol`, `PriceLib.sol`, `UserWithdrawController.sol`)
+- **Result**: 1 Medium, 1 Low/Info issue identified, all resolved (drain-mode cross-chain sweep DoS from refunded dust, expired Across fill deadline locking deposits)
+
 ## File Naming Convention
 
 Audit reports follow the naming pattern: `blend-YY-MM-DD-N-auditor.pdf`
@@ -98,10 +106,9 @@ Audit reports follow the naming pattern: `blend-YY-MM-DD-N-auditor.pdf`
 
 Across all audits, Blend has demonstrated:
 
-- ✅ Zero critical vulnerabilities
-- ✅ Zero high-risk vulnerabilities
-- ✅ Zero medium-risk vulnerabilities in published reports
-- ✅ Prompt remediation or acknowledgement of identified Low/Info findings
+- ✅ Zero critical or high-risk vulnerabilities across all audits
+- ✅ All identified Medium and Low/Info findings resolved or acknowledged
+- ✅ Prompt remediation of identified issues
 - ✅ Mature and well-maintained codebase
 - ✅ Strong security posture across all protocol components
 
