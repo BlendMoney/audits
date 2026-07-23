@@ -94,6 +94,14 @@ All audit reports are publicly available and can be found in this directory.
 - **Scope**: Cross-chain adapters and user withdraw infrastructure (`AcrossXChainAdapter.sol`, `CCTPXChainAdapter.sol`, `OFTXChainAdapter.sol`, `UserWithdrawVaultAction.sol`, `XChainVaultAction.sol`, `IXChainAdapterController.sol`, `DeallocateLib.sol`, `PriceLib.sol`, `UserWithdrawController.sol`)
 - **Result**: 1 Medium, 1 Low/Info issue identified, all resolved (drain-mode cross-chain sweep DoS from refunded dust, expired Across fill deadline locking deposits)
 
+### 12. AllowlistedSwapAdapter Security Review
+
+- **Auditor**: yAudit (panda, adriro)
+- **Date**: June 26, 2026
+- **File**: `blend-26-06-26-0-yaudit.pdf`
+- **Scope**: AllowlistedSwapAdapter contract (`AllowlistedSwapAdapter.sol`, `SwapAdapter.sol`)
+- **Result**: No critical, high, medium, or low severity issues; 5 informational findings acknowledged (stale adapter balances, dusting DoS, persistent approvals, Bundler3 caller bypass, Safe withdrawal power)
+
 ## File Naming Convention
 
 Audit reports follow the naming pattern: `blend-YY-MM-DD-N-auditor.pdf`
